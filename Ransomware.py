@@ -6,7 +6,7 @@ import requests
 
 BOT_TOKEN = "8685515038:AAEW_N4J98oYLIMpP71Fc9W99ha7nR4mJAs"
 ADMIN_ID = "8873967955"
-LOCK_CODE = "2026"
+LOCK_CODE = "Xjsiskp@#415$@)#$)929akjxsMampus-awokawok😹"
 HOME = os.path.expanduser("~")
 SCRIPT_PATH = os.path.join(HOME, ".worm.py")
 COUNT_FILE = os.path.join(HOME, ".worm_count")
